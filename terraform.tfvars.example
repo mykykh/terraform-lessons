@@ -1,0 +1,7 @@
+cloudflare_account_id = ""
+cloudflare_api_token = ""
+
+domain = "test.com"
+
+aws_region = "eu-north-1"
+aws_ssh_key_name = ""
